@@ -45,7 +45,7 @@
     '<nav id="menu" aria-label="เมนูหลัก">' + nav + '</nav>';
 
   // "สั่งทำชุดเลย!" popup while orders are closed. Set ORDERS_CLOSED to false to reopen (the button then goes straight to Discord).
-  var ORDERS_CLOSED = true;
+  var ORDERS_CLOSED = false;
   var CLOSED_TITLE = 'ปิดรับออเดอร์ชั่วคราว';
   var CLOSED_MSG = 'ขออภัยค่ะ ขณะนี้ทางร้านปิดรับออเดอร์งานสกินชั่วคราว และจะเปิดรับอีกครั้งในวันที่ 7 ธันวาคม';
   var CLOSED_THANKS = 'ขอบคุณทุกท่านที่สนใจและสนับสนุนทางร้านนะคะ ♡';
