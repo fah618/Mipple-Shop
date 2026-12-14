@@ -5,11 +5,12 @@
    date   : expected finish date, YYYY-MM-DD
    updated: set to today's date when you change something (shown above the table), or null */
 window.MIPPLE_QUEUE = {
-  "updated": "2026-12-11T19:25:45.251Z",
+  "updated": "2026-12-14T13:16:19.039Z",
   "rows": [
     {"id":"TOT261208-01","name":"Boa","type":"เซตแมลงแกะ","status":"done","date":"2026-12-10","payment":"full"},
     {"id":"TOT261211-01","name":"Red Riding Hood","type":"ชุดแกะ","status":"done","date":"2026-12-11","payment":"full"},
-    {"id":"TOT261211-02","name":"The Flash","type":"หน้ากากกวิ้น","status":"wip","date":"2026-12-12","payment":"full"},
-    {"id":"TOT261211-03","name":"Barbie","type":"เซตแมลงคาว","status":"wait","date":"2026-12-14","payment":"full"}
+    {"id":"TOT261211-02","name":"The Flash","type":"หน้ากากกวิ้น","status":"done","date":"2026-12-12","payment":"full"},
+    {"id":"TOT261211-03","name":"Barbie","type":"เซตแมลงคาว","status":"done","date":"2026-12-14","payment":"full"},
+    {"id":"TOT261214-01","name":"Zero two","type":"เซตแมลงต่าย","status":"wip","date":"2026-12-16","payment":"full"}
   ]
 };
