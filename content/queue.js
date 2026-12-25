@@ -5,7 +5,7 @@
    date   : expected finish date, YYYY-MM-DD
    updated: set to today's date when you change something (shown above the table), or null */
 window.MIPPLE_QUEUE = {
-  "updated": "2026-12-24T12:25:25.677Z",
+  "updated": "2026-12-25T10:29:01.599Z",
   "rows": [
     {"id":"TOT261208-01","name":"Boa","type":"เซตแมลงแกะ","status":"done","date":"2026-12-10","payment":"full"},
     {"id":"TOT261211-01","name":"Red Riding Hood","type":"ชุดแกะ","status":"done","date":"2026-12-11","payment":"full"},
@@ -13,6 +13,6 @@ window.MIPPLE_QUEUE = {
     {"id":"TOT261211-03","name":"Barbie","type":"เซตแมลงคาว","status":"done","date":"2026-12-14","payment":"full"},
     {"id":"TOT261214-01","name":"Zero two","type":"เซตแมลงต่าย","status":"done","date":"2026-12-16","payment":"full"},
     {"id":"TOT261221-01","name":"Albedo","type":"เซตแมลงคาว","status":"wip","date":"2026-12-23","payment":"dep"},
-    {"id":"TOT261221-02","name":"Chibiusa","type":"เซตแมลงคาว","status":"wait","date":"2026-12-24","payment":"full"}
+    {"id":"TOT261221-02","name":"Chibiusa","type":"เซตแมลงคาว","status":"wip","date":"2026-12-27","payment":"full"}
   ]
 };
